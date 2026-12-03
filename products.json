@@ -3,7 +3,7 @@
     "code": "B700-19#半漂",
     "colors": "半漂",
     "spec": "7支微弹 莱赛尔",
-    "width": "190",
+    "width": "185",
     "weight": "350",
     "composition": "54棉 21莱赛尔 24聚酯纤维 1氨纶",
     "price": "20",
@@ -19,6 +19,30 @@
     "weight": "380",
     "composition": "43棉 17莱赛尔 33涤纶 5黏胶 2氨纶",
     "price": "24",
+    "category": "白胚系列",
+    "stretch": "四面弹",
+    "image": ""
+  },
+  {
+    "code": "B703-17#",
+    "colors": "藏青黑、卡其、咸菜绿",
+    "spec": "8+8x10/70+75TC 赛络纺 莱赛尔 四面弹",
+    "width": "170",
+    "weight": "380",
+    "composition": "50.5棉 34.4聚酯纤维 9莱赛尔 3.9黏胶 2.2氨纶",
+    "price": "25.5",
+    "category": "白胚系列",
+    "stretch": "四面弹",
+    "image": ""
+  },
+  {
+    "code": "B7022-17#",
+    "colors": "墨绿黑（黑底）",
+    "spec": "8+8x10/70+75TC 赛络纺 莱赛尔 四面弹",
+    "width": "170",
+    "weight": "380",
+    "composition": "50.5棉 34.4聚酯纤维 9莱赛尔 3.9黏胶 2.2氨纶",
+    "price": "25.5",
     "category": "白胚系列",
     "stretch": "四面弹",
     "image": ""
@@ -1716,7 +1740,7 @@
     "image": ""
   },
   {
-    "code": "M7284-18#兰",
+    "code": "M7285-18#兰",
     "colors": "特深兰",
     "spec": "8+8x16/55 OE超柔TR",
     "width": "180",
