@@ -618,7 +618,7 @@
     "width": "180",
     "weight": "396",
     "composition": "100棉",
-    "price": "18.5",
+    "price": "18",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -630,7 +630,7 @@
     "width": "180",
     "weight": "340",
     "composition": "100棉",
-    "price": "15.8",
+    "price": "15.3",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -642,7 +642,7 @@
     "width": "180",
     "weight": "390",
     "composition": "100棉",
-    "price": "16.8",
+    "price": "16.3",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -654,7 +654,7 @@
     "width": "190",
     "weight": "397",
     "composition": "100棉",
-    "price": "21",
+    "price": "20.5",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -666,7 +666,7 @@
     "width": "190",
     "weight": "315",
     "composition": "100棉",
-    "price": "17",
+    "price": "16.8",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -678,7 +678,7 @@
     "width": "190",
     "weight": "373",
     "composition": "100棉",
-    "price": "18",
+    "price": "17.5",
     "category": "纯棉系列",
     "stretch": "无弹",
     "image": ""
@@ -1483,6 +1483,18 @@
     "weight": "410",
     "composition": "70棉 28涤 2氨纶",
     "price": "17",
+    "category": "7支系列",
+    "stretch": "高弹",
+    "image": ""
+  },
+  {
+    "code": "7M127570#兰",
+    "colors": "特深兰",
+    "spec": "7支赛络纺TR双芯高弹",
+    "width": "170",
+    "weight": "400",
+    "composition": "68棉 24涤 6黏胶 2氨纶",
+    "price": "18",
     "category": "7支系列",
     "stretch": "高弹",
     "image": ""
